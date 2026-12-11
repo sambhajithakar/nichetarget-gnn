@@ -1,7 +1,7 @@
 {
-  "title": "NicheTarget-GNN v1.3.0: code and results for a two-stage pre-specified cross-patient evaluation of spatial target rankings",
+  "title": "NicheTarget-GNN v1.4.0: code and results for a two-stage cross-patient evaluation of graph neural network spatial target rankings in breast cancer",
   "upload_type": "software",
-  "description": "Code, analysis scripts and raw outputs for the manuscript 'Do Artificial Intelligence-Driven Spatial Target Rankings Hold Across Cancer Patients? A Two-Stage Pre-Specified Evaluation of a Graph Neural Network in Breast Cancer' (Thakar and Ghorpade; submitted to Computer Methods and Programs in Biomedicine). Includes the original single-tumour NicheTarget-GNN analyses, the pre-specified 17-donor replication (results/replication/), the post hoc read-out sensitivity analysis (results/replication_sensitivity/), and the stage-2 evaluation in six unseen tumours with its public pre-specified plan (results/revision/, plan in PRESPECIFIED_REVISION.md).",
+  "description": "Code, analysis scripts and raw outputs for the manuscript 'Within-Tumour Stability Does Not Ensure Cross-Patient Reproducibility of Graph Neural Network-Based Spatial Target Rankings in Breast Cancer' (Thakar and Ghorpade; prepared for Functional & Integrative Genomics). Includes the original single-tumour NicheTarget-GNN analyses, the 17-donor replication (results/replication/), the post hoc read-out sensitivity analysis (results/replication_sensitivity/), the stage-2 evaluation in six unseen tumours with its publicly time-stamped plan (results/revision/, PRESPECIFIED_REVISION.md), and the v9 exploratory analyses C, D, E, G, H, W with the corrected Fig. 2 and Fig. 3 scripts (scripts/v9/, results/revision_v9/).",
   "creators": [
     {
       "name": "Thakar, Sambhaji Balaso",
@@ -21,9 +21,9 @@
     "breast cancer",
     "target ranking",
     "cross-patient reproducibility",
-    "pre-specified evaluation",
+    "two-stage evaluation",
     "negative result"
   ],
   "access_right": "open",
-  "version": "1.3.0"
+  "version": "1.4.0"
 }
