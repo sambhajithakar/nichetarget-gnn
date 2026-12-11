@@ -1,0 +1,2 @@
+{"readout": ["FASN", "ABCC11", "MDM2", "FOXA1", "TCIM", "ENAH", "BASP1", "TENT5C", "SERHL2", "EPCAM", "POLR2J3", "CTTN", "AR", "CENPF", "CXCR4"], "n_scan": 10157, "alpha": 0.25}
+scanned in 788s

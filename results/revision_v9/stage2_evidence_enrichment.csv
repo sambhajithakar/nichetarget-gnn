@@ -1,0 +1,10 @@
+rule,method,OT_breast,OT_breast_top25,OT_clinical,OT_clinical_top25,DepMap_breast,DepMap_breast_top25
+de,DE,4,4.5,4,8.5,1,0.0
+de,DE-niche,2,3.5,4,9.5,4,0.0
+de,GNN,5,2.5,4,8.0,3,0.5
+de,LR-niche,6,5.5,6,11.5,0,0.0
+de,NbrCorr-niche,5,5.5,3,9.5,6,1.0
+malignant_specific,DE-niche,3,5.5,4,8.0,4,0.0
+malignant_specific,GNN,5,4.5,4,8.5,4,1.0
+malignant_specific,LR-niche,6,6.0,6,12.5,0,0.0
+malignant_specific,NbrCorr-niche,5,5.5,3,9.0,6,1.5

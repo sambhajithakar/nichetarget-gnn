@@ -1,0 +1,24 @@
+{
+ "vs_rep1_median": {
+  "global": 1.0,
+  "niche-max": 1.0
+ },
+ "vs_rep1_ci95": {
+  "niche-max": [
+   0.0,
+   4.0
+  ],
+  "global": [
+   0.0,
+   4.0
+  ]
+ },
+ "global_minus_nichemax_median": 0.0,
+ "wilcoxon_two_sided_p": 0.5885063552717107,
+ "allpairs_median": {
+  "global": 3.0,
+  "niche-max": 4.0
+ },
+ "median_frac_top25_best_niche_small": 0.44,
+ "chance_median": 2.4703557312252964
+}

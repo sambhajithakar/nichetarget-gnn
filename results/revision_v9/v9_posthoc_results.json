@@ -1,0 +1,281 @@
+{
+ "stage1_tieaware_vs_rep1": {
+  "median": {
+   "DE": "3.0",
+   "DE-niche": "6.0",
+   "GNN": "1.0",
+   "LR-niche": "21.0",
+   "NbrCorr-niche": "1.0"
+  },
+  "chance": {
+   "DE": "2.47",
+   "DE-niche": "2.47",
+   "GNN": "2.47",
+   "LR-niche": "2.47",
+   "NbrCorr-niche": "2.47"
+  },
+  "ci95": {
+   "DE": "(2.0, 4.0)",
+   "DE-niche": "(5.0, 8.0)",
+   "GNN": "(0.0, 4.0)",
+   "LR-niche": "(20.0, 21.0)",
+   "NbrCorr-niche": "(1.0, 4.0)"
+  }
+ },
+ "C_allpairs_stage1": {
+  "GNN": {
+   "median_all_pairs": 4.0,
+   "IQR": [
+    2.0,
+    7.0
+   ],
+   "median_chance": 2.47,
+   "pairs_above_chance": 91,
+   "n_pairs": 136,
+   "per_discovery_median_range": [
+    1.0,
+    8.0
+   ]
+  },
+  "LR-niche": {
+   "median_all_pairs": 21.5,
+   "IQR": [
+    20.02,
+    22.25
+   ],
+   "median_chance": 2.47,
+   "pairs_above_chance": 136,
+   "n_pairs": 136,
+   "per_discovery_median_range": [
+    19.1,
+    23.0
+   ]
+  },
+  "DE-niche": {
+   "median_all_pairs": 8.0,
+   "IQR": [
+    5.0,
+    10.0
+   ],
+   "median_chance": 2.47,
+   "pairs_above_chance": 131,
+   "n_pairs": 136,
+   "per_discovery_median_range": [
+    5.0,
+    10.0
+   ]
+  },
+  "DE": {
+   "median_all_pairs": 6.0,
+   "IQR": [
+    3.0,
+    10.0
+   ],
+   "median_chance": 2.47,
+   "pairs_above_chance": 105,
+   "n_pairs": 136,
+   "per_discovery_median_range": [
+    2.0,
+    11.0
+   ]
+  },
+  "NbrCorr-niche": {
+   "median_all_pairs": 3.0,
+   "IQR": [
+    1.0,
+    7.0
+   ],
+   "median_chance": 2.47,
+   "pairs_above_chance": 86,
+   "n_pairs": 136,
+   "per_discovery_median_range": [
+    1.0,
+    7.0
+   ]
+  }
+ },
+ "D_common_universe": {
+  "n_universe": 181,
+  "n_readout_union_removed": 99,
+  "chance": 3.45,
+  "median_overlap": {
+   "DE": 5.0,
+   "DE-niche": 6.0,
+   "GNN": 2.0,
+   "LR-niche": 17.35,
+   "NbrCorr-niche": 4.0
+  },
+  "ci95": {
+   "GNN": [
+    2.0,
+    4.0
+   ],
+   "LR-niche": [
+    16.49,
+    17.37
+   ],
+   "DE-niche": [
+    5.0,
+    6.0
+   ],
+   "DE": [
+    4.0,
+    6.0
+   ],
+   "NbrCorr-niche": [
+    3.0,
+    6.0
+   ]
+  }
+ },
+ "G_readout_vs_overlap": {
+  "readout_genes_shared_with_rep1_median": 2.0,
+  "range": [
+   0,
+   4
+  ],
+  "spearman_rho_p_by_method": {
+   "GNN": [
+    0.749,
+    0.001
+   ],
+   "LR-niche": [
+    0.024,
+    0.926
+   ],
+   "DE-niche": [
+    -0.109,
+    0.676
+   ],
+   "DE": [
+    0.368,
+    0.147
+   ],
+   "NbrCorr-niche": [
+    0.477,
+    0.053
+   ]
+  }
+ },
+ "within_tumour_rep1_vs_rep2_tieaware": {
+  "GNN": 20.0,
+  "LR-niche": 18.0,
+  "DE-niche": 10.0,
+  "DE": 17.0,
+  "NbrCorr-niche": 13.0
+ },
+ "G_gnn_minus_DE_stage1": {
+  "median_diff": -1.0,
+  "ci95": [
+   -3.0,
+   -1.0
+  ],
+  "wilcoxon_two_sided_p": 0.029867928038808444
+ },
+ "stage2": {
+  "GNN": {
+   "ms_median": 4.0,
+   "ms_ci95": [
+    3.43,
+    7.0
+   ],
+   "default_median": 3.73,
+   "above_chance_ms": 3,
+   "sign_p_ms": 0.65625,
+   "paired_diff_median": 1.0,
+   "paired_diff_ci95": [
+    -0.22,
+    1.74
+   ],
+   "n_nonzero_diff": 5,
+   "wilcoxon_one_sided_p": 0.0625
+  },
+  "LR-niche": {
+   "ms_median": 19.27,
+   "ms_ci95": [
+    14.43,
+    21.12
+   ],
+   "default_median": 18.405,
+   "above_chance_ms": 6,
+   "sign_p_ms": 0.015625,
+   "paired_diff_median": 0.835,
+   "paired_diff_ci95": [
+    -2.73,
+    2.71
+   ],
+   "n_nonzero_diff": 6,
+   "wilcoxon_one_sided_p": 0.5
+  },
+  "DE-niche": {
+   "ms_median": 6.5,
+   "ms_ci95": [
+    5.5,
+    10.0
+   ],
+   "default_median": 7.0,
+   "above_chance_ms": 6,
+   "sign_p_ms": 0.015625,
+   "paired_diff_median": 0.5,
+   "paired_diff_ci95": [
+    -1.5,
+    4.5
+   ],
+   "n_nonzero_diff": 5,
+   "wilcoxon_one_sided_p": 0.25
+  },
+  "DE": {
+   "ms_median": 9.365,
+   "ms_ci95": [
+    5.98,
+    10.18
+   ],
+   "default_median": 4.5,
+   "above_chance_ms": 6,
+   "sign_p_ms": 0.015625,
+   "paired_diff_median": 3.865,
+   "paired_diff_ci95": [
+    0.48,
+    7.18
+   ],
+   "n_nonzero_diff": 6,
+   "wilcoxon_one_sided_p": 0.03125
+  },
+  "NbrCorr-niche": {
+   "ms_median": 4.5,
+   "ms_ci95": [
+    1.5,
+    6.5
+   ],
+   "default_median": 5.0,
+   "above_chance_ms": 3,
+   "sign_p_ms": 0.65625,
+   "paired_diff_median": 0.0,
+   "paired_diff_ci95": [
+    -2.5,
+    2.0
+   ],
+   "n_nonzero_diff": 6,
+   "wilcoxon_one_sided_p": 0.640625
+  },
+  "DE-unmasked": {
+   "ms_median": 4.5,
+   "ms_ci95": [
+    3.5,
+    7.0
+   ],
+   "default_median": NaN,
+   "above_chance_ms": 4,
+   "sign_p_ms": 0.34375,
+   "paired_diff_median": NaN,
+   "paired_diff_ci95": [
+    NaN,
+    NaN
+   ],
+   "n_nonzero_diff": 0,
+   "wilcoxon_one_sided_p": NaN
+  }
+ },
+ "sign_test_5_of_6_one_sided": 0.109375,
+ "sign_test_3_of_6_one_sided": 0.65625
+}

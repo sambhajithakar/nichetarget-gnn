@@ -1,0 +1,33 @@
+{
+ "caption": "Rep1 (313-gene panel, default read-out), ensemble member 0 reloaded from results/xenium_rep1/model0_params.pkl; expression of each candidate multiplied by (1 \u2212 inhibition) in all cells, ligand\u2013receptor edges recomputed, 10,157 scan cells as in the original run; ranking by niche-maximum efficacy (negative values set to zero); 298 non-read-out candidates. The 100% rerun reproduced the saved full-knockout scores (maximum absolute difference 9.9e-17). Tie-aware top-25 overlap (1,000 draws) and Spearman correlation with the full-knockout ranking. One section and one model; exploratory.",
+ "rows": [
+  {
+   "label": "75% inhibition",
+   "alpha": 0.75,
+   "overlap": 24.0,
+   "spearman": 0.9899740372457032,
+   "n_nonzero": 135
+  },
+  {
+   "label": "50% inhibition",
+   "alpha": 0.5,
+   "overlap": 22.0,
+   "spearman": 0.943314993212863,
+   "n_nonzero": 127
+  },
+  {
+   "label": "25% inhibition",
+   "alpha": 0.25,
+   "overlap": 21.0,
+   "spearman": 0.8922496949926189,
+   "n_nonzero": 115
+  },
+  {
+   "label": "100% (rerun of full knockout)",
+   "alpha": 1.0,
+   "overlap": 25.0,
+   "spearman": 0.9999999999999999,
+   "n_nonzero": 141
+  }
+ ]
+}
