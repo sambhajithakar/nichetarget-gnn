@@ -1,0 +1,282 @@
+{
+ "GNN": {
+  "above": 3,
+  "n": 6,
+  "p_calibrated": 0.7422,
+  "p_binomial_half": 0.6562,
+  "per_tumour": [
+   {
+    "tumour": "P17",
+    "n": 157,
+    "decided": 24,
+    "chance": 3.981,
+    "overlap": 5.0,
+    "p_null_above": 0.564
+   },
+   {
+    "tumour": "P22",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 4.0,
+    "p_null_above": 0.558
+   },
+   {
+    "tumour": "P24",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 9.0,
+    "p_null_above": 0.549
+   },
+   {
+    "tumour": "P26",
+    "n": 152,
+    "decided": 16,
+    "chance": 4.112,
+    "overlap": 3.51,
+    "p_null_above": 0.507
+   },
+   {
+    "tumour": "P29",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 4.0,
+    "p_null_above": 0.572
+   },
+   {
+    "tumour": "P32",
+    "n": 155,
+    "decided": 23,
+    "chance": 4.032,
+    "overlap": 3.35,
+    "p_null_above": 0.541
+   }
+  ]
+ },
+ "DE-unmasked": {
+  "above": 4,
+  "n": 6,
+  "p_calibrated": 0.4671,
+  "p_binomial_half": 0.3438,
+  "per_tumour": [
+   {
+    "tumour": "P17",
+    "n": 157,
+    "decided": 24,
+    "chance": 3.981,
+    "overlap": 7.0,
+    "p_null_above": 0.555
+   },
+   {
+    "tumour": "P22",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 5.0,
+    "p_null_above": 0.545
+   },
+   {
+    "tumour": "P24",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 4.0,
+    "p_null_above": 0.547
+   },
+   {
+    "tumour": "P26",
+    "n": 152,
+    "decided": 24,
+    "chance": 4.112,
+    "overlap": 4.0,
+    "p_null_above": 0.592
+   },
+   {
+    "tumour": "P29",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 7.0,
+    "p_null_above": 0.566
+   },
+   {
+    "tumour": "P32",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 3.0,
+    "p_null_above": 0.571
+   }
+  ]
+ },
+ "DE-niche": {
+  "above": 6,
+  "n": 6,
+  "p_calibrated": 0.0333,
+  "p_binomial_half": 0.0156,
+  "per_tumour": [
+   {
+    "tumour": "P17",
+    "n": 157,
+    "decided": 24,
+    "chance": 3.981,
+    "overlap": 11.0,
+    "p_null_above": 0.558
+   },
+   {
+    "tumour": "P22",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 7.0,
+    "p_null_above": 0.556
+   },
+   {
+    "tumour": "P24",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 6.0,
+    "p_null_above": 0.56
+   },
+   {
+    "tumour": "P26",
+    "n": 152,
+    "decided": 24,
+    "chance": 4.112,
+    "overlap": 5.0,
+    "p_null_above": 0.594
+   },
+   {
+    "tumour": "P29",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 9.0,
+    "p_null_above": 0.568
+   },
+   {
+    "tumour": "P32",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 6.0,
+    "p_null_above": 0.567
+   }
+  ]
+ },
+ "NbrCorr-niche": {
+  "above": 3,
+  "n": 6,
+  "p_calibrated": 0.768,
+  "p_binomial_half": 0.6562,
+  "per_tumour": [
+   {
+    "tumour": "P17",
+    "n": 157,
+    "decided": 24,
+    "chance": 3.981,
+    "overlap": 5.0,
+    "p_null_above": 0.555
+   },
+   {
+    "tumour": "P22",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 0.0,
+    "p_null_above": 0.553
+   },
+   {
+    "tumour": "P24",
+    "n": 158,
+    "decided": 24,
+    "chance": 3.956,
+    "overlap": 7.0,
+    "p_null_above": 0.548
+   },
+   {
+    "tumour": "P26",
+    "n": 152,
+    "decided": 24,
+    "chance": 4.112,
+    "overlap": 3.0,
+    "p_null_above": 0.593
+   },
+   {
+    "tumour": "P29",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 4.0,
+    "p_null_above": 0.57
+   },
+   {
+    "tumour": "P32",
+    "n": 155,
+    "decided": 24,
+    "chance": 4.032,
+    "overlap": 6.0,
+    "p_null_above": 0.568
+   }
+  ]
+ },
+ "LR-niche": {
+  "above": 6,
+  "n": 6,
+  "p_calibrated": 0.0088,
+  "p_binomial_half": 0.0156,
+  "per_tumour": [
+   {
+    "tumour": "P17",
+    "n": 157,
+    "decided": 21,
+    "chance": 3.981,
+    "overlap": 21.1,
+    "p_null_above": 0.442
+   },
+   {
+    "tumour": "P22",
+    "n": 158,
+    "decided": 21,
+    "chance": 3.956,
+    "overlap": 21.12,
+    "p_null_above": 0.429
+   },
+   {
+    "tumour": "P24",
+    "n": 158,
+    "decided": 15,
+    "chance": 3.956,
+    "overlap": 15.74,
+    "p_null_above": 0.44
+   },
+   {
+    "tumour": "P26",
+    "n": 152,
+    "decided": 22,
+    "chance": 4.112,
+    "overlap": 21.11,
+    "p_null_above": 0.512
+   },
+   {
+    "tumour": "P29",
+    "n": 155,
+    "decided": 18,
+    "chance": 4.032,
+    "overlap": 17.44,
+    "p_null_above": 0.592
+   },
+   {
+    "tumour": "P32",
+    "n": 155,
+    "decided": 13,
+    "chance": 4.032,
+    "overlap": 13.11,
+    "p_null_above": 0.35
+   }
+  ]
+ }
+}
