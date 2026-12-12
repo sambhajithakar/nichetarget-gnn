@@ -33,3 +33,8 @@
   niche genes were printed). No parameter or rule was changed after that test. Sensitivity without P10 (21 lockbox
   tumours): M3 0.64 vs M2 0.68 (H1a p = 0.999), M4 0.72 vs M2 0.68 (H1b p = 0.28), H2 AUROC 0.93 vs 0.64
   (p = 4.8e-7). Conclusions unchanged.
+
+## D11 (Stage 3b, 12 Dec 2026)
+GSE304137 provides FPKM only (no counts). The plan said CPM; FPKM was used, with the expression filter as mean FPKM >= 1.
+Per-gene length factors are constant across samples, so the mixture model is still linear per gene; NNLS weights genes
+slightly differently. Decided before looking at any result.
