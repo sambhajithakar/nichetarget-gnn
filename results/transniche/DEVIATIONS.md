@@ -22,3 +22,14 @@
   as earlier project analyses (10.5281/zenodo.17161166, combined_model_crispr_data.csv). TNBC lines fixed in
   scripts/transniche/evidence.py (22 lines; those present in the file are used).
 - 12 Dec 2026: in-place z-scoring in cluster_and_type (identical result, lower memory) after the external run of GSM10116354 ran out of memory; the two external tumours already processed were not rerun.
+
+## Disclosures added after the results (12 Dec 2026, 04:30 UTC)
+
+- D9 Timing: the plan header says "00:55 UTC"; the GitHub activity record shows the plan commit 75366dd pushed at
+  00:48:43 UTC (branch creation), the code freeze f07497f at 01:05:11 UTC and the results 5d4ef71 at 01:31:08 UTC.
+  The header time was an estimate written into the file; the activity record is authoritative.
+- D10 Lockbox exposure: lockbox tumour P10 (GSM10073485) was the file opened before the plan to read the gene list,
+  and after the plan was pushed it was also used once as a timing and debugging test of the effects code (its top
+  niche genes were printed). No parameter or rule was changed after that test. Sensitivity without P10 (21 lockbox
+  tumours): M3 0.64 vs M2 0.68 (H1a p = 0.999), M4 0.72 vs M2 0.68 (H1b p = 0.28), H2 AUROC 0.93 vs 0.64
+  (p = 4.8e-7). Conclusions unchanged.
