@@ -1,0 +1,35 @@
+{
+ "n_tumours_ok": 8,
+ "missing": [],
+ "P1": {
+  "median_orig": 0.5,
+  "median_proseg": 0.44,
+  "median_drop_points": 5.000000000000002,
+  "n_drop": 6,
+  "n_rise": 0,
+  "p_one_sided": 0.015625,
+  "verdict": "largely robust to re-segmentation"
+ },
+ "P2": {
+  "median_orig": 0.0006196441206197463,
+  "median_proseg": 0.0005243625782895833,
+  "median_change": -0.00011697242114977057,
+  "n_lower": 8,
+  "p_two_sided": 0.0078125,
+  "positive_control_holds": true
+ },
+ "secondary_M3": {
+  "median_orig": 0.48,
+  "median_proseg": 0.42,
+  "p_one_sided": 0.109375
+ },
+ "secondary_M4": {
+  "median_orig": 0.52,
+  "median_proseg": 0.45999999999999996,
+  "p_one_sided": 0.078125
+ },
+ "median_rho_top50_M2": 0.7009843937575029,
+ "median_rho_all_pairs": 0.5315693339408989,
+ "median_median_beta_ratio_top50_M2": 0.7558131289798751,
+ "median_top_genes_nonmal_higher_proseg": 0.9661016949152542
+}
