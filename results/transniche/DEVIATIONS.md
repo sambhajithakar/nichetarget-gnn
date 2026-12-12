@@ -21,3 +21,4 @@
 - D8 DepMap: depmap.org downloads need a browser check from this environment; used the same Zenodo DepMap export
   as earlier project analyses (10.5281/zenodo.17161166, combined_model_crispr_data.csv). TNBC lines fixed in
   scripts/transniche/evidence.py (22 lines; those present in the file are used).
+- 12 Dec 2026: in-place z-scoring in cluster_and_type (identical result, lower memory) after the external run of GSM10116354 ran out of memory; the two external tumours already processed were not rerun.

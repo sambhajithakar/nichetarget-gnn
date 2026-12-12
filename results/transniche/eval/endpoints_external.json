@@ -1,0 +1,96 @@
+{
+ "label": "external",
+ "n_tumours": 6,
+ "qc": {
+  "GSM10116352": true,
+  "GSM10116353": true,
+  "GSM10116354": true,
+  "GSM10116355": true,
+  "GSM10116356": true,
+  "GSM10116357": true
+ },
+ "median_rate": {
+  "chance": 0.24682139253279514,
+  "M0": 0.555,
+  "M2": 0.8,
+  "M3": 0.73,
+  "M1": 0.8,
+  "M4": 0.82,
+  "M4_noLLM": 0.83
+ },
+ "tests": {
+  "M3_vs_M2": {
+   "median_diff": -0.06999999999999995,
+   "n_better": 0,
+   "n_worse": 6,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "supported": false
+  },
+  "M4_vs_M2": {
+   "median_diff": 0.02999999999999997,
+   "n_better": 4,
+   "n_worse": 1,
+   "p": 0.1875,
+   "p_holm": 0.375,
+   "supported": false
+  },
+  "M0_vs_chance": {
+   "median_diff": 0.2999445005045409,
+   "p": 0.015625
+  },
+  "M1_vs_chance": {
+   "median_diff": 0.5459737638748738,
+   "p": 0.015625
+  },
+  "M2_vs_chance": {
+   "median_diff": 0.5553985872855702,
+   "p": 0.015625
+  },
+  "M3_vs_chance": {
+   "median_diff": 0.47494450050454085,
+   "p": 0.015625
+  },
+  "M4_vs_chance": {
+   "median_diff": 0.5709989909182644,
+   "p": 0.015625
+  },
+  "M4_noLLM_vs_chance": {
+   "median_diff": 0.5909989909182645,
+   "p": 0.015625
+  },
+  "M3_vs_M0": {
+   "median_diff": 0.17499999999999996,
+   "p_two_sided": 0.03125
+  },
+  "M3_vs_M1": {
+   "median_diff": -0.04999999999999999,
+   "p_two_sided": 0.125
+  },
+  "M4_vs_M4_noLLM": {
+   "median_diff": -5.551115123125783e-17,
+   "p_two_sided": 0.53125
+  },
+  "M4_vs_M3": {
+   "median_diff": 0.08999999999999997,
+   "p_two_sided": 0.03125
+  },
+  "H2_ai_vs_z": {
+   "n": 6,
+   "median_auc_ai": 0.8096315946925703,
+   "median_auc_z": 0.6620801702323442,
+   "median_diff": 0.1581775067750677,
+   "p": 0.03125,
+   "p_holm": 0.09375,
+   "supported": false
+  },
+  "H2_ai_vs_prior": {
+   "median_auc_prior": 0.7605357212992419,
+   "p_two_sided": 0.09375
+  },
+  "H2_ai_vs_noLLM": {
+   "median_auc_noLLM": 0.8109536127828811,
+   "p_two_sided": 1.0
+  }
+ }
+}

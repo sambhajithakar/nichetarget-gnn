@@ -67,7 +67,9 @@ def cluster_and_type(Y, genes, seed=0):
     var = np.asarray(Y.multiply(Y).mean(0)).ravel() - mu ** 2
     hv = np.argsort(-var, kind="stable")[:2000]
     Z = Y[:, hv].toarray()
-    Z = (Z - Z.mean(0)) / (Z.std(0) + 1e-6)
+    sd = Z.std(0) + 1e-6          # in-place z-scoring (same result, lower memory for large sections)
+    Z -= Z.mean(0)
+    Z /= sd
     Z -= Z.mean(0)
     # PCA 20 via eigen-decomposition of the covariance (2000 x 2000)
     C = (Z.T @ Z) / len(Z)

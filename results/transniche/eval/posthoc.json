@@ -1,0 +1,168 @@
+{
+ "S1": {
+  "pairs": 4955,
+  "pooled_bh_sig": 757,
+  "pooled_sig_with_pred_prob_below_0.8": 672,
+  "pooled_sig_with_I2_above_0.75": 354,
+  "median_I2": 0.719265676147301,
+  "frac_I2_above_0.75": 0.4286579212916246,
+  "pairs_pred_prob_above_0.8": 86
+ },
+ "rank_agreement_train_to_lockbox_mu": {
+  "z_fixed": 0.6562542165432897,
+  "pred_prob": 0.6603002199092735,
+  "single_tumour_z_median": 0.3034161239667478
+ },
+ "top50_frac_nonmalignant_higher": {
+  "M2": 1.0,
+  "M3": 1.0,
+  "M1": 1.0,
+  "M4": 1.0,
+  "M4_noLLM": 1.0
+ },
+ "universe_frac_nonmalignant_higher_genes": 0.5933400605449042,
+ "malignant_specific_ge_1.0": {
+  "n_pairs": 2015,
+  "chance": 0.08560794044665013,
+  "z_fixed": {
+   "median_replication": 0.14,
+   "median_sign": 0.54,
+   "top10": [
+    "SDC4|myeloid",
+    "PVT1|bplasma",
+    "SMARCA4|bplasma",
+    "HSF1|bplasma",
+    "PRRC2A|bplasma",
+    "DVL1|bplasma",
+    "ILF3|bplasma",
+    "PTCD3|bplasma",
+    "KHSRP|bplasma",
+    "PHB2|bplasma"
+   ]
+  },
+  "pred_prob": {
+   "median_replication": 0.13,
+   "median_sign": 0.56,
+   "top10": [
+    "SRSF2|tnk",
+    "KHSRP|bplasma",
+    "DVL1|bplasma",
+    "ALYREF|endothelial",
+    "NOLC1|bplasma",
+    "TUFM|endothelial",
+    "SFPQ|endothelial",
+    "FUS|tnk",
+    "USP5|bplasma",
+    "TCF20|tnk"
+   ]
+  },
+  "z_pooled": {
+   "median_replication": 0.16999999999999998,
+   "median_sign": 0.54,
+   "top10": [
+    "HSF1|bplasma",
+    "SLC9A3R1|bplasma",
+    "PEG10|bplasma",
+    "MUC1|bplasma",
+    "FUS|tnk",
+    "USP5|tnk",
+    "POR|bplasma",
+    "ATIC|tnk",
+    "SRSF2|tnk",
+    "TOP1MT|bplasma"
+   ]
+  },
+  "m4_prob": {
+   "median_replication": 0.16999999999999998,
+   "median_sign": 0.59,
+   "top10": [
+    "C1QBP|endothelial",
+    "SDC4|myeloid",
+    "HNRNPM|endothelial",
+    "CDC20|endothelial",
+    "NOP2|tnk",
+    "PTCD3|tnk",
+    "MCM2|tnk",
+    "PRKDC|endothelial",
+    "TK1|endothelial",
+    "RRM2|tnk"
+   ]
+  },
+  "p_pred_vs_zfixed": 0.08695579194355965,
+  "p_m4_vs_zfixed": 0.01845725595178458
+ },
+ "malignant_specific_ge_2.0": {
+  "n_pairs": 200,
+  "chance": 0.07,
+  "z_fixed": {
+   "median_replication": 0.12,
+   "median_sign": 0.38,
+   "top10": [
+    "CDH3|myeloid",
+    "CDC42BPG|endothelial",
+    "LAD1|tnk",
+    "IRX1|bplasma",
+    "S100A1|fibroblast",
+    "FASN|bplasma",
+    "IRX1|fibroblast",
+    "LAD1|bplasma",
+    "S100A1|bplasma",
+    "CADM4|fibroblast"
+   ]
+  },
+  "pred_prob": {
+   "median_replication": 0.08,
+   "median_sign": 0.33,
+   "top10": [
+    "IRX1|fibroblast",
+    "MCM4|endothelial",
+    "SLC25A10|endothelial",
+    "S100A1|fibroblast",
+    "GABRP|fibroblast",
+    "CDC42BPG|endothelial",
+    "GABRP|endothelial",
+    "LAD1|tnk",
+    "CDH3|myeloid",
+    "EHF|fibroblast"
+   ]
+  },
+  "z_pooled": {
+   "median_replication": 0.08,
+   "median_sign": 0.3,
+   "top10": [
+    "PEG10|bplasma",
+    "MUC1|bplasma",
+    "DHCR24|bplasma",
+    "LAD1|myeloid",
+    "IRX1|fibroblast",
+    "CDH3|myeloid",
+    "CDH3|endothelial",
+    "PROM2|bplasma",
+    "CDC42BPG|endothelial",
+    "DHCR24|endothelial"
+   ]
+  },
+  "m4_prob": {
+   "median_replication": 0.12,
+   "median_sign": 0.36,
+   "top10": [
+    "MCM4|endothelial",
+    "GABRP|tnk",
+    "GABRP|endothelial",
+    "S100A1|fibroblast",
+    "CDH3|tnk",
+    "LAD1|tnk",
+    "S100A1|bplasma",
+    "PADI2|endothelial",
+    "PEG10|endothelial",
+    "IRX1|fibroblast"
+   ]
+  },
+  "p_pred_vs_zfixed": 0.009384361609677466,
+  "p_m4_vs_zfixed": 0.1621351427341109
+ },
+ "strong_train_effects_z_gt_3": {
+  "n": 443,
+  "n_malignant_specific": 21
+ }
+}
