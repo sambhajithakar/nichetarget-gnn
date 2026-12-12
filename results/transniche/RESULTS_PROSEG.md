@@ -18,4 +18,4 @@ consistent (no tumour improved; p = 0.016). Reading: re-segmentation lowered mar
 removed a small, consistent part of the replicated niche signal (about a quarter of the effect size, 5 points of
 replication), but most of the signal survived. So segmentation spillover explains part, not most, of the replicated
 niche effects; the rest is either real induction or contamination that Proseg also does not remove (Proseg lowered the
-contamination index by only about 15%). Proseg runs used one seed per tumour and cell numbers fell by 1-15%.
+contamination index by a median of only 17%, range 12-29%). Proseg runs used one seed per tumour and cell numbers fell by 1-15%.
