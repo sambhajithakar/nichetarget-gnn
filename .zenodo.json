@@ -1,7 +1,7 @@
 {
-  "title": "NicheTarget-GNN v1.4.0: code and results for a two-stage cross-patient evaluation of graph neural network spatial target rankings in breast cancer",
+  "title": "NicheTarget-GNN v1.5.1: code and results for a three-stage cross-patient evaluation of AI spatial target rankings in breast cancer",
   "upload_type": "software",
-  "description": "Code, analysis scripts and raw outputs for the manuscript 'Within-Tumour Stability Does Not Ensure Cross-Patient Reproducibility of Graph Neural Network-Based Spatial Target Rankings in Breast Cancer' (Thakar and Ghorpade; prepared for Functional & Integrative Genomics). Includes the original single-tumour NicheTarget-GNN analyses, the 17-donor replication (results/replication/), the post hoc read-out sensitivity analysis (results/replication_sensitivity/), the stage-2 evaluation in six unseen tumours with its publicly time-stamped plan (results/revision/, PRESPECIFIED_REVISION.md), and the v9 exploratory analyses C, D, E, G, H, W with the corrected Fig. 2 and Fig. 3 scripts (scripts/v9/, results/revision_v9/).",
+  "description": "Code, analysis scripts and raw outputs for the manuscript 'Artificial Intelligence and Machine Learning for Spatial Target Ranking in Breast Cancer: Within-Tumour Stability Does Not Ensure Cross-Patient Reproducibility of a Graph Neural Network' (Thakar and Ghorpade; prepared for Functional &amp; Integrative Genomics). Includes the original single-tumour NicheTarget-GNN analyses, the 17-donor replication (results/replication/), the post hoc read-out sensitivity analysis (results/replication_sensitivity/), the stage-2 evaluation in six unseen tumours with its publicly time-stamped plan (results/revision/), the v9 exploratory analyses (scripts/v9/, results/revision_v9/), and stage 3: cross-patient transfer of niche effects in 44 triple-negative tumours with a 22-tumour lockbox, plus three artefact checks on public data (CytoSig and mixture-null co-culture, Proseg re-segmentation, paracrine induction in tumour cells measured alone), each with its analysis plan pushed before the test data were read (results/transniche/, scripts/transniche/).",
   "creators": [
     {
       "name": "Thakar, Sambhaji Balaso",
@@ -25,5 +25,5 @@
     "negative result"
   ],
   "access_right": "open",
-  "version": "1.4.0"
+  "version": "1.5.1"
 }
