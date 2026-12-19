@@ -1,0 +1,270 @@
+{
+ "set_sizes": {
+  "myeloid": 41,
+  "tnk": 16,
+  "fibroblast": 11,
+  "bplasma": 3,
+  "endothelial": 6
+ },
+ "n_universe": 991,
+ "D1_cmBCAF": {
+  "n_columns": 9,
+  "columns": [
+   "BT20",
+   "BT474",
+   "MCF7",
+   "MDA-MB-231",
+   "MDA-MB-361",
+   "MDA-MB-468",
+   "SKBR",
+   "T47D",
+   "ZR75.1"
+  ],
+  "n_universe_genes": 926,
+  "fibroblast": {
+   "n_set": 10,
+   "n_bg": 916,
+   "med_set": 0.006908173267808682,
+   "med_bg": -0.0001787675555844359,
+   "p": 0.4983401078302879,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 5,
+    "p_sign": 1.0
+   },
+   "p_holm": 0.4983401078302879,
+   "supported": false
+  },
+  "myeloid": {
+   "n_set": 40,
+   "n_bg": 886,
+   "med_set": 0.05644264942094601,
+   "med_bg": -0.002119446913235734,
+   "p": 0.002430764960631383,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 5,
+    "p_sign": 1.0
+   }
+  },
+  "tnk": {
+   "n_set": 16,
+   "n_bg": 910,
+   "med_set": 0.021742363262287956,
+   "med_bg": -0.0003000663232803902,
+   "p": 0.1600388562545454,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 4,
+    "p_sign": 1.0
+   }
+  },
+  "tnbc_only": {
+   "columns": [
+    "BT20",
+    "MDA-MB-231",
+    "MDA-MB-468"
+   ],
+   "n_set": 10,
+   "n_bg": 916,
+   "med_set": 0.02729347807830429,
+   "med_bg": -0.020060324497916504,
+   "p": 0.09279949018280315
+  },
+  "top_induced_set_genes": {
+   "MXRA7": 0.167,
+   "GNAI2": 0.097,
+   "THBS1": 0.094,
+   "ITGB5": 0.032,
+   "MMP14": 0.01
+  }
+ },
+ "D1_cmNHDF": {
+  "n_columns": 9,
+  "columns": [
+   "BT20",
+   "BT474",
+   "MCF7",
+   "MDA-MB-231",
+   "MDA-MB-361",
+   "MDA-MB-468",
+   "SKBR",
+   "T47D",
+   "ZR75.1"
+  ],
+  "n_universe_genes": 926,
+  "fibroblast": {
+   "n_set": 10,
+   "n_bg": 916,
+   "med_set": 0.04881664967721289,
+   "med_bg": 0.009455820089410594,
+   "p": 0.014953710459384269,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 7,
+    "p_sign": 0.1796875
+   }
+  },
+  "myeloid": {
+   "n_set": 40,
+   "n_bg": 886,
+   "med_set": 0.025836102533711713,
+   "med_bg": 0.009828681746502532,
+   "p": 0.22110749980033967,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 5,
+    "p_sign": 1.0
+   }
+  },
+  "tnk": {
+   "n_set": 16,
+   "n_bg": 910,
+   "med_set": 0.03904186542426702,
+   "med_bg": 0.009933691843355241,
+   "p": 0.22575099724091646,
+   "per_line": {
+    "n_lines": 9,
+    "n_set_higher": 4,
+    "p_sign": 1.0
+   }
+  },
+  "tnbc_only": {
+   "columns": [
+    "BT20",
+    "MDA-MB-231",
+    "MDA-MB-468"
+   ],
+   "n_set": 10,
+   "n_bg": 916,
+   "med_set": 0.06197944087374552,
+   "med_bg": 0.012407340326705096,
+   "p": 0.07815011794544156
+  }
+ },
+ "D2_IFNG": {
+  "n_columns": 11,
+  "columns": [
+   "A375",
+   "A549",
+   "COLO205",
+   "HCC827",
+   "HCT116",
+   "HGC27",
+   "HUH6",
+   "MCF7",
+   "MDAMB231",
+   "NCIH1437",
+   "SW620"
+  ],
+  "n_universe_genes": 979,
+  "fibroblast": {
+   "n_set": 11,
+   "n_bg": 968,
+   "med_set": -0.049518620798528465,
+   "med_bg": 0.014581173394668277,
+   "p": 0.9311167055510655,
+   "per_line": {
+    "n_lines": 11,
+    "n_set_higher": 4,
+    "p_sign": 0.548828125
+   }
+  },
+  "myeloid": {
+   "n_set": 41,
+   "n_bg": 938,
+   "med_set": 0.0986199673691793,
+   "med_bg": 0.011712528573027197,
+   "p": 0.00014614766896392273,
+   "per_line": {
+    "n_lines": 11,
+    "n_set_higher": 10,
+    "p_sign": 0.01171875
+   }
+  },
+  "tnk": {
+   "n_set": 16,
+   "n_bg": 963,
+   "med_set": 0.9490510863894521,
+   "med_bg": 0.012221594420823228,
+   "p": 6.130738356896704e-07,
+   "per_line": {
+    "n_lines": 11,
+    "n_set_higher": 11,
+    "p_sign": 0.0009765625
+   },
+   "p_holm": 1.839221507069011e-06,
+   "supported": true
+  },
+  "tnbc_only": {
+   "columns": [
+    "MDAMB231"
+   ],
+   "n_set": 16,
+   "n_bg": 963,
+   "med_set": 1.0582554413110914,
+   "med_bg": -0.10859297545695402,
+   "p": 5.153714767091139e-07
+  },
+  "top_induced_set_genes": {
+   "GBP1": 4.851,
+   "WARS": 4.446,
+   "IRF1": 4.108,
+   "STAT1": 3.275,
+   "MX1": 2.086
+  }
+ },
+ "D3_myeloid_coculture": {
+  "n_columns": 2,
+  "columns": [
+   "24",
+   "72"
+  ],
+  "n_universe_genes": 987,
+  "fibroblast": {
+   "n_set": 11,
+   "n_bg": 976,
+   "med_set": -0.15101760167522468,
+   "med_bg": 0.19466801940822598,
+   "p": 0.9786014540188703,
+   "per_line": {
+    "n_lines": 2,
+    "n_set_higher": 0,
+    "p_sign": 0.5
+   }
+  },
+  "myeloid": {
+   "n_set": 40,
+   "n_bg": 947,
+   "med_set": 0.31227120761632854,
+   "med_bg": 0.19220265926251945,
+   "p": 0.037956676973571565,
+   "per_line": {
+    "n_lines": 2,
+    "n_set_higher": 1,
+    "p_sign": 1.0
+   },
+   "p_holm": 0.07591335394714313,
+   "supported": false
+  },
+  "tnk": {
+   "n_set": 15,
+   "n_bg": 972,
+   "med_set": 0.28963617958751353,
+   "med_bg": 0.19345670891628386,
+   "p": 0.2350209345995094,
+   "per_line": {
+    "n_lines": 2,
+    "n_set_higher": 0,
+    "p_sign": 0.5
+   }
+  },
+  "top_induced_set_genes": {
+   "TAP1": 1.474,
+   "CD44": 1.111,
+   "ZYX": 0.983,
+   "STAT1": 0.878,
+   "PALLD": 0.867
+  }
+ }
+}
