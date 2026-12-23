@@ -1,0 +1,46 @@
+{
+ "qc": {
+  "GSM9509134": true,
+  "GSM9509135": true,
+  "GSM9509136": true,
+  "GSM9509137": true,
+  "GSM9509138": true,
+  "GSM9509139": true
+ },
+ "n_tumours": 6,
+ "tumours": [
+  "GSM9509134",
+  "GSM9509135",
+  "GSM9509136",
+  "GSM9509137",
+  "GSM9509138",
+  "GSM9509139"
+ ],
+ "n_universe_genes": 1118,
+ "n_pairs": 5590,
+ "tests": {
+  "H5a_M2_vs_M0": {
+   "median_M2": 0.44999999999999996,
+   "median_M0": 0.35,
+   "median_chance": 0.12495527728085867,
+   "median_diff": 0.07000000000000003,
+   "n_better": 5,
+   "p": 0.09375,
+   "p_holm": 0.09375,
+   "supported": false
+  },
+  "H5b_prior_vs_own_z": {
+   "n": 6,
+   "median_prior": 0.904265873015873,
+   "median_own_z": 0.40577380952380954,
+   "p": 0.015625,
+   "p_holm": 0.03125,
+   "supported": true
+  },
+  "breast_top50_in_lung": {
+   "n_pairs_present": 44,
+   "median_rate": 0.5454545454545454,
+   "median_chance": 0.12495527728085867
+  }
+ }
+}
