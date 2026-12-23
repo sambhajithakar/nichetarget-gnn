@@ -1,0 +1,101 @@
+{
+ "loo_train": {
+  "C1": {
+   "median": 0.61,
+   "mean": 0.62
+  },
+  "C2": {
+   "median": 0.66,
+   "mean": 0.6318181818181818
+  },
+  "C3": {
+   "median": 0.66,
+   "mean": 0.6345454545454545
+  },
+  "C4": {
+   "median": 0.66,
+   "mean": 0.6354545454545455
+  }
+ },
+ "selected_M5": "C2",
+ "selection_note": "highest LOO median C2 (0.660); within 1 pt: ['C2', 'C3', 'C4']; chosen C2",
+ "confirmatory": {
+  "lockbox": {
+   "n": 22,
+   "median_M5": 0.72,
+   "median_M2": 0.67,
+   "median_chance": 0.12250252270433906,
+   "median_diff": 0.020000000000000018,
+   "n_better": 13,
+   "n_worse": 8,
+   "p": 0.15642301848560375,
+   "p_holm": 0.15642301848560375,
+   "supported": false
+  },
+  "external": {
+   "n": 6,
+   "median_M5": 0.79,
+   "median_M2": 0.8,
+   "median_chance": 0.24682139253279514,
+   "median_diff": 0.020000000000000018,
+   "n_better": 4,
+   "n_worse": 1,
+   "p": 0.0625,
+   "p_holm": 0.125,
+   "supported": false
+  }
+ },
+ "overlap_M5_M2_top50": 38,
+ "M5_top50": [
+  "MSN:myeloid",
+  "IRF1:tnk",
+  "GBP1:tnk",
+  "CTSL:myeloid",
+  "STAT1:tnk",
+  "FSTL1:fibroblast",
+  "STAT1:myeloid",
+  "WARS:tnk",
+  "TAP1:tnk",
+  "GNAI2:myeloid",
+  "NFKB2:tnk",
+  "MVP:myeloid",
+  "ZYX:myeloid",
+  "MVP:tnk",
+  "CORO1C:myeloid",
+  "GSTO1:myeloid",
+  "GRN:myeloid",
+  "TAP2:tnk",
+  "OAS3:tnk",
+  "CD44:myeloid",
+  "MMP14:fibroblast",
+  "PALLD:fibroblast",
+  "PML:tnk",
+  "PLAUR:myeloid",
+  "ITGB5:fibroblast",
+  "GBP1:myeloid",
+  "MSN:tnk",
+  "ANXA2:myeloid",
+  "NBL1:fibroblast",
+  "NFKB2:myeloid",
+  "TAP1:myeloid",
+  "IRF1:myeloid",
+  "CYLD:tnk",
+  "THBS1:fibroblast",
+  "TNIP1:tnk",
+  "IFI16:myeloid",
+  "TAP2:myeloid",
+  "GRB2:myeloid",
+  "MSN:bplasma",
+  "EPAS1:endothelial",
+  "WARS:myeloid",
+  "MAN2B1:myeloid",
+  "MAN1A1:bplasma",
+  "TIMP2:fibroblast",
+  "GNS:myeloid",
+  "COL4A2:endothelial",
+  "CYBA:myeloid",
+  "ANXA5:myeloid",
+  "MVP:bplasma",
+  "MYH9:myeloid"
+ ]
+}
