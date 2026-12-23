@@ -1,69 +1,82 @@
-# NicheTarget-GNN
+# NicheTarget-GNN / TransNiche
 
-Code and data outputs for the manuscript *Do Artificial Intelligence-Driven Spatial Target Rankings Hold Across Cancer Patients? A Two-Stage Pre-Specified Evaluation of a Graph Neural Network in Breast Cancer* (Thakar and Ghorpade; manuscript under review). License: MIT. Please cite the archived release (see `CITATION.cff`; Zenodo concept DOI [10.5281/zenodo.23349189](https://doi.org/10.5281/zenodo.23349189), which always resolves to the latest version).
+Code, analysis plans and results for the manuscript *Artificial Intelligence and Machine Learning
+for Spatial Target Ranking in Breast Cancer: Within-Tumour Stability Does Not Ensure Cross-Patient
+Reproducibility of a Graph Neural Network* (Thakar and Ghorpade; under review), and a small command
+line tool that runs the cross-patient workflow on any 10x Xenium dataset.
 
-Releases: v1.0.0 and v1.1.0 accompanied an earlier single-tumour version of the manuscript. v1.2.0 adds the pre-specified cross-patient replication in 17 breast cancer donors (`results/replication/`, plan in `results/replication/PRESPECIFIED.md`) and the post hoc read-out sensitivity analysis (`results/replication_sensitivity/`). v1.3.0 (current) adds the stage-2 evaluation in six unseen tumours, whose plan was made public before the expression data were downloaded (`results/revision/`, plan in `results/revision/PRESPECIFIED_REVISION.md`).
+License: MIT. Please cite the archived release: Zenodo concept DOI
+[10.5281/zenodo.23349189](https://doi.org/10.5281/zenodo.23349189), which always resolves to the
+latest version (see `CITATION.cff`).
 
-Niche-aware graph neural network with counterfactual target inhibition for ranking cell-state-specific, selective drug targets from spatial transcriptomics.
+> **What this is for.** Spatial transcriptomics is often used to nominate drug targets for malignant
+> cells inside their niche, usually from one tumour. This repository measures whether such a ranking
+> holds in the next patient, and provides a ranking that transfers, together with the checks that
+> tell you when a replicating effect is an artefact rather than biology.
+
+## Install
+
+```bash
+git clone https://github.com/sambhajithakar/nichetarget-gnn
+cd nichetarget-gnn
+pip install -e .            # numpy, scipy, pandas, h5py, pyarrow, scikit-learn
+pip install -e '.[gnn]'     # adds PyTorch, needed only for the graph neural network
+transniche --help
+```
+
+## Quick start
+
+```bash
+transniche effects  --data xenium_dir --out effects      # per-tumour niche effects
+transniche rank     --effects effects  --out rank        # cross-patient rankings (M2, M3, M5)
+transniche evaluate --rank rank --effects held_out --out eval
+```
+
+`docs/TUTORIAL.md` walks through the whole thing on six public lung tumours, about 125 MB of
+download and ten minutes of compute.
+
+Run the tests with `python3 -m unittest tests.test_cli`, `python3 -I tests/test_npgrad.py` and,
+if you have the Xenium data locally, `python3 -I tests/test_h5lite.py`.
+
+## What the three steps do
+
+| Step | What happens |
+|---|---|
+| `effects` | Per tumour: 20-cluster *k*-means, lineage per cluster from fixed marker sets, then, in malignant cells, OLS of log-normalised expression on the fractions of fibroblast, myeloid, T/NK, B/plasma and endothelial cells among the 15 nearest cells, adjusted for library size and a gene-specific spillover covariate, with standard errors clustered over 200-micrometre tiles |
+| `rank` | Over the tumours given: M2 fixed-effect inverse-variance meta-analysis, M3 predictive probability that the effect is positive in a new patient (REML random effects), M5 expected probability that the pair replicates in a new patient under the evaluation rule |
+| `evaluate` | For each held-out tumour, the share of a ranking's top 50 (gene, niche) pairs that are positive with one-sided *p* < 0.05 there, against that tumour's chance rate, with one-sided Wilcoxon tests between rankings |
 
 ## Layout
-| Path | What it is |
-|---|---|
-| `nichetarget/simulate.py` | Simulator with planted paracrine (L1→R1, L2→R2), intrinsic (D1), non-selective (E1), passenger and decoy genes |
-| `nichetarget/graph.py` | k-NN cell graph, LR edge features, niche composition |
-| `nichetarget/model.py` | Edge-aware graph attention + FiLM niche conditioning; masked-expression training |
-| `nichetarget/counterfactual.py` | In-silico inhibition, niche-resolved efficacy, selectivity, final score |
-| `nichetarget/baselines.py` | DE, neighbourhood correlation, LR-communication (global and niche-stratified) |
-| `scripts/run_simulation.py` | Simulation benchmark (`--hide-lr L1 R1` for the incomplete-database scenario) |
-| `scripts/summarise_simulation.py` | Tables and Figs 3–5 |
-| `scripts/make_figures_static.py` | Figs 1–2 |
-| `results/simulation/` | Raw outputs (JSON per scenario, per-gene rankings per seed, logs); `superseded_untied_metrics/` holds the first analysis of seeds 1–5 with untied ranks, kept for transparency |
-| `results/simulation_v2/` | Ensemble and hybrid variants on seeds 6–10 |
-
-## Reproduce
-```bash
-pip install -r requirements.txt
-python scripts/run_simulation.py --seeds 1 2 3 4 5 --out results/simulation
-python scripts/run_simulation.py --seeds 1 2 3 4 5 --main-only --hide-lr L1 R1 --out results/simulation
-python scripts/summarise_simulation.py results/simulation ../manuscript/figures
-# follow-up variants (3-model ensemble, hybrid with LR-communication) on fresh seeds
-python scripts/run_simulation.py --seeds 6 7 8 9 10 --main-only --n-ensemble 3 --hide-lr L1 R1 --out results/simulation_v2
-python scripts/run_simulation.py --seeds 6 7 8 9 10 --main-only --n-ensemble 3 --out results/simulation_v2
-```
-Seed 0 was used for development only. CPU is enough (about 10 min per seed on 4 cores).
-
-## Real-data analyses (NumPy implementation)
-PyTorch could not be installed in the environment used for the real-data runs, so `nichetarget/npgrad.py`, `np_model.py`, `np_graph.py`, `np_counterfactual.py` and `np_baselines.py` re-implement the same model, optimiser and counterfactual scan in NumPy only (gradients checked in `tests/test_npgrad.py`; parity on simulation in `results/parity_numpy/`). `nichetarget/h5lite.py` reads 10x `.h5` files without h5py (`tests/test_h5lite.py`).
 
 | Path | What it is |
 |---|---|
-| `scripts/prepare_data.py` | Xenium outputs -> `rep*.pkl`; Perturb-map `.h5` -> `npz/`; DepMap breast summary |
-| `scripts/run_xenium.py` | GNN ensemble, hybrid and baselines on a Xenium section (pre-specified design in the docstring) |
-| `scripts/evaluate_xenium.py` | Open Targets / clinical-stage drug / DepMap enrichment and Rep1-vs-Rep2 concordance |
-| `scripts/run_perturbmap.py` | Perturb-map in-silico knockout validation (pre-specified protocol in the docstring) |
-| `scripts/make_fig_xenium.py`, `make_fig_perturbmap.py`, `make_tables_xenium.py` | Fig. 6, Fig. 7, Table 3 / S4 |
-| `results/xenium_rep1/`, `results/xenium_rep2/` | Per-gene scores (`gene_scores.csv`), run info, logs, trained parameters |
-| `results/xenium_evaluation/` | Evidence evaluation and replicate concordance |
-| `results/perturbmap/` | `perturbmap_validation.csv`, per-read-out effects, logs, `spearman_bootstrap_ci.csv` |
-| `scripts/stats_supplement.py` | Benjamini–Hochberg *q*-values for the evidence tests (`results/xenium_evaluation/evidence_tests_bh.csv`) and bootstrap CIs for the Perturb-map Spearman values |
-| `scripts/figvec.py`, `make_figures_vector.py` | Submission figures as vector PDF + TIFF (Figs 1–5, S1, graphical abstract); Figs 6–7 come from `make_fig_xenium.py` / `make_fig_perturbmap.py` |
+| `nichetarget/transniche.py` | Niche effects, random-effects meta-analysis, ranking scores |
+| `nichetarget/cli.py` | The `transniche` command line tool |
+| `nichetarget/graph.py`, `model.py`, `counterfactual.py` | Niche-aware graph neural network: k-NN graph with ligand-receptor edge features, edge-aware attention with FiLM niche conditioning, in-silico inhibition and selectivity |
+| `nichetarget/baselines.py`, `np_*.py` | Differential expression, neighbourhood correlation and ligand-receptor communication baselines; NumPy implementations used for the real data |
+| `nichetarget/simulate.py` | Simulator with planted paracrine, intrinsic, non-selective, passenger and decoy genes |
+| `scripts/transniche/` | The stage-3 pipeline: `run_effects.py`, `fit_train.py`, `evaluate.py`, `posthoc.py`, `proseg_compare.py`, `invitro.py`, `paracrine.py`, `stage3e.py`, `stage3f.py`, `stage3g.py` |
+| `results/transniche/` | Every analysis plan and every result of stage 3, one `PRESPECIFIED_*.md` and one `RESULTS_*.md` per stage, plus `DEVIATIONS.md` |
+| `results/replication/`, `results/revision/`, `results/simulation*/` | Stages 1 and 2 and the simulation benchmark |
 
-Data: 10x Genomics "Xenium_FFPE_Human_Breast_Cancer_Rep1/Rep2"; GEO GSE193460 (Perturb-map); Open Targets Platform 26.09 (`fetch_ot.py`); DepMap 25Q2 (Zenodo 17161166); NicheNet v1/v2 and CellPhoneDB v2.1.7 ligand–receptor pairs (`build_lr.py`). Copies of the processed inputs are in `../data/`.
+## Analysis plans
 
-```bash
-export OPENBLAS_NUM_THREADS=1   # run ensemble members as parallel processes instead
-python scripts/prepare_data.py xenium --root xenium_rep1/x --cells xenium_rep1/rep1_cells.csv.gz --out rep1.pkl
-python scripts/run_xenium.py --data rep1.pkl --section rep1 --lr lr_pairs_human.csv --out results/xenium_rep1 --n-ensemble 3 --steps 500
-python scripts/run_xenium.py --data rep2.pkl --section other --lr lr_pairs_human.csv --out results/xenium_rep2 --n-ensemble 3 --steps 500
-python scripts/evaluate_xenium.py --runs results/xenium_rep1 results/xenium_rep2 --ot-assoc breast_carcinoma_associations.csv \
-    --ot-drugs panel_druggability.csv --depmap panel_breast_gene_effect.csv --out results/xenium_evaluation
-python scripts/prepare_data.py perturbmap --raw perturbmap/raw --out perturbmap/npz
-python scripts/run_perturbmap.py --npz perturbmap/npz --raw perturbmap/raw --lr lr_pairs_mouse.csv --out results/perturbmap \
-    --seeds 1 2 3 --variants full no_spatial
-```
-On a 4-core CPU one Xenium ensemble member takes about 15–20 min to train and 25 min to scan 298 genes (use `--members 0 1 2 --no-combine` in separate processes, then run once more with `--members -1` to load them and combine); one Perturb-map model takes 15 min (no spatial) to 85 min (full).
+Every stage has a plan that was committed and pushed before the data it tests were opened, and a
+results file that reports the outcome whichever way it went:
 
-```bash
-python scripts/stats_supplement.py --results results
-python scripts/make_figures_vector.py figures_out   # Figs 1-5, S1, graphical abstract
-```
+| Stage | Plan | Question | Outcome |
+|---|---|---|---|
+| 3 | `PRESPECIFIED_TRANSNICHE.md` | Does a transfer-probability or AI ranking beat a 22-patient meta-analysis? Does a cross-patient prior say which of one patient's hits transfer? | Rankings: no. Prior: yes (AUROC 0.93 against 0.65) |
+| 3b | `PRESPECIFIED_INVITRO.md` | Are the replicated genes cytokine-inducible? Does co-culture show induction beyond mixed-in partner mRNA? | Inducible; no residual induction in unsorted co-culture |
+| 3c | `PRESPECIFIED_PROSEG.md` | Does probabilistic re-segmentation remove the signal? | Contamination down in 8 of 8, effects 24% smaller, ranking largely holds |
+| 3d | `PRESPECIFIED_PARACRINE.md` | Are the genes induced in tumour cells measured alone? | T/NK axis yes (IFN-gamma, 11 of 11 lines); fibroblast no; myeloid nominal |
+| 3e | `PRESPECIFIED_STAGE3E.md` | Does a ranking aimed at the evaluation metric beat the meta-analysis? | No (72% against 67%, p = 0.16) |
+| 3f | `PRESPECIFIED_STAGE3F.md` | Are the myeloid and fibroblast sets induced by TNF-alpha and TGF-beta in tumour cells alone? | Myeloid yes (16 of 17 lines); fibroblast no |
+| 3g | `PRESPECIFIED_STAGE3G.md` | Does the cross-patient result repeat in another cancer type? | Yes in six lung tumours (prior AUROC 0.90 against 0.41) |
+
+## Data
+
+All public. Xenium breast Rep1/Rep2 and GSM7780155 (10x Genomics, Janesick et al.), GSE311609
+(breast and lung), GSE350571, GSE348499, GSE193460; the in-vitro series GSE304137, GSE70884,
+GSE180941, GSE331483, GSE51221 and GSE154646; CytoSig, GenePT embeddings, Open Targets and DepMap.
+Exact accessions and versions are in the manuscript's data availability statement.

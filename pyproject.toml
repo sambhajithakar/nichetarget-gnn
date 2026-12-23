@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nichetarget"
+version = "1.6.0"
+description = "Cross-patient evaluation of spatial niche-target rankings: per-tumour niche effects, multi-patient rankings and transfer prediction"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Sambhaji Balaso Thakar" },
+  { name = "Pradnya Namdev Ghorpade" },
+]
+keywords = ["spatial transcriptomics", "Xenium", "drug targets", "reproducibility", "meta-analysis"]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "h5py>=3.9",
+  "scikit-learn>=1.4",
+  "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+gnn = ["torch>=2.2"]
+figures = ["matplotlib>=3.8", "Pillow>=10.0"]
+
+[project.scripts]
+transniche = "nichetarget.cli:main"
+
+[project.urls]
+Source = "https://github.com/sambhajithakar/nichetarget-gnn"
+Archive = "https://doi.org/10.5281/zenodo.23349189"
+
+[tool.setuptools]
+packages = ["nichetarget"]
