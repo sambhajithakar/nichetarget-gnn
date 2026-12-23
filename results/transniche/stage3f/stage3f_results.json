@@ -1,0 +1,182 @@
+{
+ "set_sizes": {
+  "myeloid": 41,
+  "tnk": 16,
+  "fibroblast": 11,
+  "bplasma": 3,
+  "endothelial": 6
+ },
+ "n_universe": 991,
+ "E1": {
+  "series": "GSE51221",
+  "stimulus": "TNF-alpha",
+  "n_lines": 17,
+  "n_genes_universe": 965,
+  "axes": {
+   "myeloid": {
+    "n_set": 41,
+    "n_bg": 924,
+    "med_set": 0.07861586638810103,
+    "med_bg": -0.010516270691458473,
+    "p": 1.8977091731092595e-07
+   },
+   "tnk": {
+    "n_set": 16,
+    "n_bg": 949,
+    "med_set": 0.27374808920267957,
+    "med_bg": -0.010196928798247113,
+    "p": 1.139521868193432e-08
+   },
+   "fibroblast": {
+    "n_set": 11,
+    "n_bg": 954,
+    "med_set": -0.042145273153044546,
+    "med_bg": -0.008817696194484439,
+    "p": 0.6986811626318544
+   },
+   "bplasma": {
+    "n_set": 3,
+    "n_bg": 962,
+    "med_set": 0.0035681438034415886,
+    "med_bg": -0.009196002985477991,
+    "p": 0.45843347449910693
+   },
+   "endothelial": {
+    "n_set": 6,
+    "n_bg": 959,
+    "med_set": -0.017272799715965133,
+    "med_bg": -0.009073489725402157,
+    "p": 0.5145684102833787
+   }
+  },
+  "per_line": {
+   "myeloid": {
+    "n_units": 17,
+    "n_set_higher": 16,
+    "p_sign": 0.000274658203125
+   },
+   "tnk": {
+    "n_units": 17,
+    "n_set_higher": 17,
+    "p_sign": 1.52587890625e-05
+   },
+   "fibroblast": {
+    "n_units": 17,
+    "n_set_higher": 11,
+    "p_sign": 0.332305908203125
+   },
+   "bplasma": {
+    "n_units": 17,
+    "n_set_higher": 10,
+    "p_sign": 0.629058837890625
+   },
+   "endothelial": {
+    "n_units": 17,
+    "n_set_higher": 11,
+    "p_sign": 0.332305908203125
+   }
+  },
+  "myeloid_without_shared_ISG": {
+   "n_set": 37,
+   "n_bg": 924,
+   "med_set": 0.04032943877548428,
+   "med_bg": -0.010516270691458473,
+   "p": 1.0056995846569307e-05
+  }
+ },
+ "E2": {
+  "series": [
+   "GSE154646"
+  ],
+  "stimulus": "TGF-beta1",
+  "n_conditions": 8,
+  "n_lines": 2,
+  "conditions": [
+   "GSE154646:sw480-tet2:b1",
+   "GSE154646:sw480-vector:b1",
+   "GSE154646:sw620-tet2:b1",
+   "GSE154646:sw620-vector:b1",
+   "GSE154646:sw480-tet2:b2",
+   "GSE154646:sw480-vector:b2",
+   "GSE154646:sw620-tet2:b2",
+   "GSE154646:sw620-vector:b2"
+  ],
+  "n_genes_universe": 990,
+  "axes": {
+   "myeloid": {
+    "n_set": 41,
+    "n_bg": 949,
+    "med_set": 0.03901785542901315,
+    "med_bg": -0.02093292417915993,
+    "p": 0.060200227050704665
+   },
+   "tnk": {
+    "n_set": 16,
+    "n_bg": 974,
+    "med_set": 0.13257287635744305,
+    "med_bg": -0.019673864563765076,
+    "p": 0.044737033163280364
+   },
+   "fibroblast": {
+    "n_set": 11,
+    "n_bg": 979,
+    "med_set": -0.1292870709889915,
+    "med_bg": -0.016940155660527867,
+    "p": 0.7208390767513194
+   },
+   "bplasma": {
+    "n_set": 3,
+    "n_bg": 987,
+    "med_set": -0.1718192619275456,
+    "med_bg": -0.016940155660527867,
+    "p": 0.8693575270501266
+   },
+   "endothelial": {
+    "n_set": 6,
+    "n_bg": 984,
+    "med_set": -0.21961798896976154,
+    "med_bg": -0.016467620447771836,
+    "p": 0.9651445910212756
+   }
+  },
+  "per_condition": {
+   "myeloid": {
+    "n_units": 8,
+    "n_set_higher": 7,
+    "p_sign": 0.0703125
+   },
+   "tnk": {
+    "n_units": 8,
+    "n_set_higher": 5,
+    "p_sign": 0.7265625
+   },
+   "fibroblast": {
+    "n_units": 8,
+    "n_set_higher": 3,
+    "p_sign": 0.7265625
+   },
+   "bplasma": {
+    "n_units": 8,
+    "n_set_higher": 2,
+    "p_sign": 0.2890625
+   },
+   "endothelial": {
+    "n_units": 8,
+    "n_set_higher": 0,
+    "p_sign": 0.0078125
+   }
+  }
+ },
+ "primary": {
+  "H4a_myeloid_TNF": {
+   "p": 1.8977091731092595e-07,
+   "p_holm": 3.795418346218519e-07,
+   "supported": true
+  },
+  "H4b_fibroblast_TGFB": {
+   "p": 0.7208390767513194,
+   "p_holm": 0.7208390767513194,
+   "supported": false
+  }
+ }
+}

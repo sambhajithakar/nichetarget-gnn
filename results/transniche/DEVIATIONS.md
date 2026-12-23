@@ -38,3 +38,12 @@
 GSE304137 provides FPKM only (no counts). The plan said CPM; FPKM was used, with the expression filter as mean FPKM >= 1.
 Per-gene length factors are constant across samples, so the mixture model is still linear per gene; NNLS weights genes
 slightly differently. Decided before looking at any result.
+
+## Stage 3f (2026-12-23)
+
+The plan named GSE203119 as one of the two TGF-beta series for H4b. On opening it, the matrix
+quantifies NONCODE lncRNA features only (96,411 NONHSAG identifiers, no protein-coding genes), so
+none of the fibroblast-set genes is present and the series cannot contribute to the test. It was
+dropped, and H4b was run on GSE154646 alone. No replacement series was added, because choosing one
+after seeing a result would break the design. The consequence is that H4b rests on two colon cancer
+cell lines in eight conditions and is underpowered; this is stated with the result.
